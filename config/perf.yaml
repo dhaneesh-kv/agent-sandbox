@@ -1,3 +1,3 @@
 environment: perf
-timeoutMinutes: 20
+timeoutMinutes: 21
 healthCheckPath: /health
