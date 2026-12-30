@@ -1,0 +1,3 @@
+environment: test
+timeoutMinutes: 10
+healthCheckPath: /health
